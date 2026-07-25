@@ -1,0 +1,50 @@
+import { GeoLocation } from '../types/weather';
+
+export const PRESET_CITIES: GeoLocation[] = [
+  {
+    id: 1850147,
+    name: 'Tokyo',
+    latitude: 35.6895,
+    longitude: 139.6917,
+    country: 'Japan',
+    country_code: 'JP',
+    timezone: 'Asia/Tokyo',
+  },
+  {
+    id: 2643743,
+    name: 'London',
+    latitude: 51.5085,
+    longitude: -0.1257,
+    country: 'United Kingdom',
+    country_code: 'GB',
+    timezone: 'Europe/London',
+  },
+  {
+    id: 5128581,
+    name: 'New York',
+    latitude: 40.7143,
+    longitude: -74.006,
+    country: 'United States',
+    admin1: 'New York',
+    country_code: 'US',
+    timezone: 'America/New_York',
+  },
+  {
+    id: 2988507,
+    name: 'Paris',
+    latitude: 48.8534,
+    longitude: 2.3488,
+    country: 'France',
+    country_code: 'FR',
+    timezone: 'Europe/Paris',
+  },
+  {
+    id: 2147714,
+    name: 'Sydney',
+    latitude: -33.8678,
+    longitude: 151.2073,
+    country: 'Australia',
+    country_code: 'AU',
+    timezone: 'Australia/Sydney',
+  },
+];
